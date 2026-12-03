@@ -2,7 +2,7 @@
 > Some parts of the source code is __AI-generated__ (or vibecoded), use it at your own risk.
 
 > [!WARNING]
-> Everybody who uses this shitvival src in a **public** revival will be caught by the skid police!
+> Whoever uses this shitvival src in a **public** revival will be caught by the skid police!
 # Korone Source Code
 Korone (formerly Pekora or Project X) is a popular modern Roblox revival featuring years from 2017 to 2021
 
